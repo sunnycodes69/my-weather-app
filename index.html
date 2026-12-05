@@ -10,16 +10,18 @@
       href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
       rel="stylesheet"
     />
-    <title>Document</title>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <title>Weather App</title>
   </head>
   <body>
     <div class="app">
       <header>
-        <form class="search-form">
+        <form class="search-form" id="search-form">
           <input
             type="search"
             placeholder="Enter a city..."
             class="search-form-input"
+            id="search-form-input"
             required
           />
           <input type="submit" value="Search" class="search-form-button" />
@@ -28,14 +30,14 @@
       <main>
         <div class="weather-app-data">
           <div>
-            <h1 class="weather-app-city">Richmond</h1>
+            <h1 class="weather-app-city" id="city">Richmond</h1>
             <p class="weather-app-details">
               Saturday 08:09, scattered clouds <br />
               Humidity: <strong>66%</strong>, Wind: <strong>3.13km/h</strong>
             </p>
           </div>
           <div class="weather-app-temp-container">
-          <div class="weather-emoji">☁️</div><div class="weather-temp">12</div> <div class="weather-unit">°C</div>
+          <div class="weather-emoji">☁️</div><div class="weather-temp" id="temperature">12</div> <div class="weather-unit">°C</div>
         </div>
       </main>
 
