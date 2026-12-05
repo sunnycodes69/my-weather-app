@@ -13,22 +13,30 @@
     <title>Document</title>
   </head>
   <body>
-    <header>
-      <form>
-        <input type="search" placeholder="Enter a city..." required />
-        <input type="submit" value="Search" />
-      </form>
-    </header>
     <div class="app">
+      <header>
+        <form class="search-form">
+          <input
+            type="search"
+            placeholder="Enter a city..."
+            class="search-form-input"
+            required
+          />
+          <input type="submit" value="Search" class="search-form-button" />
+        </form>
+      </header>
       <main>
-        <div>
-          <h1>Richmond</h1>
-          <p>
-            Saturday 08:09, scattered clouds <br />
-            Humidity: 66%, Wind:3.13km/h
-          </p>
+        <div class="weather-app-data">
+          <div>
+            <h1 class="weather-app-city">Richmond</h1>
+            <p class="weather-app-details">
+              Saturday 08:09, scattered clouds <br />
+              Humidity: <strong>66%</strong>, Wind: <strong>3.13km/h</strong>
+            </p>
+          </div>
+          <div class="weather-app-temp-container">
+          <div class="weather-emoji">☁️</div><div class="weather-temp">12</div> <div class="weather-unit">°C</div>
         </div>
-        <div>☁️12°C</div>
       </main>
 
       <footer>
