@@ -65,13 +65,14 @@ main {
 }
 
 .weather-emoji {
-  font-size: 56px;
-  margin-top: 24px;
+  width: 100px;
+  height: 100px;
 }
 
 .weather-temp {
   font-size: 88px;
   margin-left: 10px;
+  line-height: 1;
 }
 
 .weather-unit {
