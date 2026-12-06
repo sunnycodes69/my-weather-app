@@ -83,6 +83,7 @@ main {
 .weather-forecast {
   display: flex;
   justify-content: space-around;
+  margin-top: 30px;
 }
 
 .weather-forecast-date {
@@ -95,7 +96,6 @@ main {
 
 .weather-forecast-icon {
   text-align: center;
-  font-size: 38px;
 }
 
 .weather-forecast-temperatures {
