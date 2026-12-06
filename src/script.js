@@ -51,6 +51,12 @@ function handleSearchSubmit(event) {
   searchCity(searchInput.value);
 }
 
+function getForecast(city) {
+  let apiKey = "efc18bc2e506ba73t4ec4co7707a9768";
+  let apiUrl =
+    "https://api.shecodes.io/weather/v1/forecast?query=${city}&key=${apiKey}";
+}
+
 function displayForecast() {
   let forecastElement = document.querySelector("#forecast");
 
@@ -77,4 +83,5 @@ let searchFormElement = document.querySelector("#search-form");
 searchFormElement.addEventListener("submit", handleSearchSubmit);
 
 searchCity("Richmond");
+getForecast("Richmond");
 displayForecast();
